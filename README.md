@@ -1,16 +1,15 @@
-## Hi there 👋
+# Mario Greco
 
-<!--
-**at-mariogreco/at-mariogreco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Assistente tecnico informatico nella scuola pubblica.
+Sviluppo strumenti gratuiti e open source per i PC scolastici.
 
-Here are some ideas to get you started:
+## Progetti
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Temperino](https://github.com/at-mariogreco/temperino)**: ottimizzazione guidata di Windows 11 (PowerShell, GPL-3.0)
+- **[Cancellino](https://github.com/at-mariogreco/cancellino)**: protezione e pulizia dei PC condivisi dagli studenti (PowerShell, GPL-3.0)
+
+## Nota
+
+Progetti personali, non ufficiali e non collegati al Ministero o ai singoli istituti.
+Il codice è scritto con Claude (Anthropic); idea, scelte e prove sono mie.
+Prima dell'uso, provali su un PC di test.
